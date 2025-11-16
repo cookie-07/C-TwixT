@@ -2,7 +2,7 @@
 Implementation of TwixT in C
 
 
-To run download all the files in a folder named src.
+To run download all the files and store them in the same directory.
 
 Naviagte to the project directory and run:
 gcc main.c grid.c check.c player.c -o twixt
